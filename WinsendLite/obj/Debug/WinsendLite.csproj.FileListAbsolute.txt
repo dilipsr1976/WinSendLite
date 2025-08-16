@@ -1,0 +1,10 @@
+D:\Sample\WinsendLite\WinsendLite\obj\Debug\WinsendLite.csproj.AssemblyReference.cache
+D:\Sample\WinsendLite\WinsendLite\obj\Debug\WinsendLite.Form1.resources
+D:\Sample\WinsendLite\WinsendLite\obj\Debug\WinsendLite.Properties.Resources.resources
+D:\Sample\WinsendLite\WinsendLite\obj\Debug\WinsendLite.csproj.GenerateResource.cache
+D:\Sample\WinsendLite\WinsendLite\obj\Debug\WinsendLite.csproj.CoreCompileInputs.cache
+D:\Sample\WinsendLite\WinsendLite\bin\Debug\WinsendLite.exe.config
+D:\Sample\WinsendLite\WinsendLite\bin\Debug\WinsendLite.exe
+D:\Sample\WinsendLite\WinsendLite\bin\Debug\WinsendLite.pdb
+D:\Sample\WinsendLite\WinsendLite\obj\Debug\WinsendLite.exe
+D:\Sample\WinsendLite\WinsendLite\obj\Debug\WinsendLite.pdb
